@@ -4,63 +4,63 @@ import AnimatedSection from "./AnimatedSection";
 
 const testimonials = [
   {
-    role: "Project Manager, Barone Steel Fabricators",
+    role: "Project Manager",
     location: "New York, USA",
     text: "They kept postponing the shutdown of production, but we are finally in a position to hoist the structure. Everything looks very simple and well-executed. Thank you to you and your team for a job well done.",
     rating: 5,
     project: "6th Avenue RFP Tower"
   },
   {
-    role: "Senior Steel Fabricator, Barone Steel Fabricators",
+    role: "Senior Steel Fabricator",
     location: "New York, USA",
     text: "Halletts Point required complex shop drawings for mixed‑use framing. The clarity of the steel detailing reduced fabrication errors by over 30%. A benchmark for quality.",
     rating: 5,
     project: "Halletts Point Residential Complex"
   },
   {
-    role: "Structural Design Lead, Barone Steel Fabricators",
+    role: "Structural Design Lead",
     location: "New York, USA",
     text: "55 Hudson Yards demanded high‑rise steel framing under a tight schedule. The engineering team delivered shop drawings ahead of every milestone. Exceptional reliability.",
     rating: 5,
     project: "55 Hudson Yards"
   },
   {
-    role: "Construction Manager, Acadian Steel Fabricators",
+    role: "Construction Manager",
     location: "Asheville, USA",
     text: "The Asheville ATC Facility required seismic‑resistant steel connections. Every detail was thought through – from fabrication to erection. Zero RFIs on structural steel.",
     rating: 5,
     project: "Asheville Air Traffic Control Tower"
   },
   {
-    role: "Project Superintendent, Tri-state Iron Works Inc.",
+    role: "Project Superintendent",
     location: "Pittsburgh, USA",
     text: "For Brownsville Road Elementary, the educational steel structure came together seamlessly. The team anticipated field challenges and provided clear solutions. Great value.",
     rating: 4,
     project: "Brownsville Road Elementary School"
   },
   {
-    role: "Project Manager, Tri-state Iron Works Inc.",
+    role: "Project Manager",
     location: "Georgia, USA",
     text: "The restaurant & retail steel package for Georgia Blue Southaven was delivered on time and under budget. The shop drawings were accurate, and the on‑site support was outstanding.",
     rating: 5,
     project: "Georgia Blue Southaven"
   },
   {
-    role: "Project Director, Tri-state Iron Works Inc.",
+    role: "Project Director",
     location: "Mississippi, USA",
     text: "Working on a military readiness center requires absolute precision. The steel detailing met all DoD specs, and the team’s responsiveness was second to none. Trusted partner.",
     rating: 5,
     project: "National Guard Readiness Center"
   },
   {
-    role: "Senior Steel Fabricator, Tri-state Iron Works Inc.",
+    role: "Senior Steel Fabricator",
     location: "Memphis, USA",
     text: "The New Frayser Library’s architectural steel design blends form and function perfectly. The cantilevered roof details were executed exactly as envisioned. A civic landmark.",
     rating: 5,
     project: "New Frayser Library"
   },
   {
-    role: "Senior Steel Erector, Trinity Steel",
+    role: "Senior Steel Erector",
     location: "Pennsylvania, USA",
     text: "Norwin Stadium’s roof structure is complex, but the erection drawings were so clear that we had zero bolt mismatches. That’s rare. This team knows sports construction.",
     rating: 5,
