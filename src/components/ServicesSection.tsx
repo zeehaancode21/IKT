@@ -50,22 +50,7 @@ const services = [
     ],
     deliverables: "Shop drawings, erection drawings, bolt lists, material take-offs, and 3D BIM models."
   },
-  {
-    image: connectionImg,
-    modalImage: designModelImg, 
-    title: "Structural Steel Connection Design",
-    desc: "Design and detailing of bolted and welded connections ensuring safety and compliance with AISC, IS, and Eurocode standards.",
-    icon: "🔗",
-    detailedDesc: "Our connection design service ensures that every bolted and welded joint in your steel structure meets rigorous safety standards while optimizing material usage and installation efficiency. We specialize in designing connections that balance structural integrity, constructability, and cost-effectiveness. Our team follows AISC, IS, and Eurocode standards to deliver connection solutions that integrate seamlessly with your overall structural design, reducing complexity and accelerating project delivery.",
-    keyFeatures: [
-      "Bolted and welded connection design",
-      "Connection optimization for cost and performance",
-      "Compliance with international standards",
-      "Detailed connection drawings and specifications",
-      "Structural integrity and fatigue analysis"
-    ],
-    deliverables: "Connection design calculations, detailed connection drawings, connection schedules, and fabrication instructions."
-  },
+  
   {
     image: miscImg,
     modalImage: miscModalImg, 
@@ -81,6 +66,22 @@ const services = [
       "Fabrication-ready drawings"
     ],
     deliverables: "Detailed shop drawings for stairs, handrails, ladders, platforms, canopies, and other miscellaneous steel components."
+  },
+  {
+    image: connectionImg,
+    modalImage: designModelImg, 
+    title: "Structural Steel Connection Design & Miscellaneous Design",
+    desc: "Design and detailing of bolted and welded connections ensuring safety and compliance with AISC, IS, and Eurocode standards.",
+    icon: "🔗",
+    detailedDesc: "Our connection design service ensures that every bolted and welded joint in your steel structure meets rigorous safety standards while optimizing material usage and installation efficiency. We specialize in designing connections that balance structural integrity, constructability, and cost-effectiveness. Our team follows AISC, IS, and Eurocode standards to deliver connection solutions that integrate seamlessly with your overall structural design, reducing complexity and accelerating project delivery.",
+    keyFeatures: [
+      "Bolted and welded connection design",
+      "Connection optimization for cost and performance",
+      "Compliance with international standards",
+      "Detailed connection drawings and specifications",
+      "Structural integrity and fatigue analysis"
+    ],
+    deliverables: "Connection design calculations, detailed connection drawings, connection schedules, and fabrication instructions."
   },
   {
     image: estimationImg,
@@ -197,9 +198,10 @@ const ServicesSection = () => {
             <AnimatedSection
               key={s.title}
               delay={i * 0.1}
+              className="h-full"
             >
               <div 
-                className="group relative h-[250px] overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 cursor-pointer"
+                className="group relative h-full min-h-[300px] overflow-hidden rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 cursor-pointer"
                 onClick={() => openModal(s)}
               >
                 <img
@@ -216,18 +218,17 @@ const ServicesSection = () => {
                   <div className="absolute inset-[1px] rounded-2xl bg-transparent" />
                 </div>
 
-                <div className="relative z-10 flex h-full flex-col justify-end p-6 md:p-8">
-                  <div className="mb-4 transform transition-all duration-500 group-hover:scale-110 group-hover:translate-y-[-4px]">
-                    <span className="text-3xl md:text-4xl group-hover:animate-bounce-soft inline-block">
+                <div className="relative z-10 flex h-full min-h-[300px] flex-col justify-end p-6">
+                  <div className="mb-3 flex min-h-[4.25rem] items-center gap-3">
+                    <span className="shrink-0 text-3xl group-hover:animate-bounce-soft inline-block">
                       {s.icon}
                     </span>
+                    <h3 className="min-w-0 font-display text-lg font-bold text-white leading-tight transition-all duration-300 group-hover:text-orange-400">
+                      {s.title}
+                    </h3>
                   </div>
 
-                  <h3 className="font-display text-xl md:text-2xl font-bold text-white mb-3 leading-tight transition-all duration-300 group-hover:text-orange-400">
-                    {s.title}
-                  </h3>
-
-                  <p className="text-sm leading-relaxed text-gray-200/90 group-hover:text-white transition-colors duration-300 line-clamp-3">
+                  <p className="text-sm leading-relaxed text-gray-200/90 group-hover:text-white transition-colors duration-300 line-clamp-3 min-h-[4.3rem]">
                     {s.desc}
                   </p>
 
