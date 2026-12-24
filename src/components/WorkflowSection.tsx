@@ -7,7 +7,7 @@ const steps = [
   { icon: Box, title: "3D Modeling", desc: "BIM-ready 3D model creation in Tekla." },
   { icon: Ruler, title: "Steel Detailing", desc: "Fabrication and erection drawing production." },
   { icon: CheckCircle, title: "Drawing Approval", desc: "Client review and revision cycles." },
-  { icon: HardHat, title: "Fabrication Drawings", desc: "Drawings for fabrication and field use." },
+  { icon: HardHat, title: "Fabrication Drawings", desc: "Drawings for fabrication and erection." },
 ];
 
 const WorkflowSection = () => (
