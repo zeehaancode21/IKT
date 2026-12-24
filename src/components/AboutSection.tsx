@@ -5,7 +5,7 @@ import { useState, useEffect } from "react";
 const metrics = [
   { value: 200, suffix: "+", label: "Projects Completed", icon: "🏗️" },
   { value: 14, suffix: "+", label: "Years Experience", icon: "📅" },
-  { value: 20, suffix: "+", label: "Clients", icon: "🤝" },
+  { value: 12, suffix: "+", label: "Clients", icon: "🤝" },
   { value: 72, suffix: "+", label: "Engineering Professionals", icon: "👷" },
 ];
 
